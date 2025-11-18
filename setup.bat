@@ -44,7 +44,6 @@ if not exist ".git" (
     echo git remote add origin https://github.com/ahmadjaved079/mlops-ass3.git
     echo git push -u origin main
 )
-
 echo.
 echo === Setup Complete! ===
 echo.
